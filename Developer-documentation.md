@@ -33,7 +33,7 @@ $currentRate = <float>                      //Store for current price rate. Pers
 
 $currentTaskStart = <timestamp | null>      //Start time for running task if any. Not persistent.
 
-$current currentTaskReference = <taskObject | null>        //Pointer to current project.tasks if any. Not persistent.
+$currentTaskReference = <taskObject | null>        //Pointer to current project.tasks if any. Not persistent.
 
 $projects = [                               //Array store for projects objects. Persistent.
     {
