@@ -1,5 +1,26 @@
 # Developer documentation
 
+## Flujo de medición de tiempos.
+
+1. Cuando se activa un proyecto:
+> * Si los stores currentTaskReference y currentTaskStart son != de null
+> > 1. Creamos un objeto { start: currentTaskStart, end: Date.now() } y lo añadimos a currentTaskReference
+> * En cualquier caso:
+> > 1. Establecemos currentTaskStart = Date.now()
+> > 1. Establecemos currentTaskReference = a proyectoIniciado.tasks
+2. Cuando se detienen todos los proyectos:
+> * Si los stores currentTaskReference y currentTaskStart son != de null
+> > 1. Creamos un objeto { start: currentTaskStart, end: Date.now() } y lo añadimos a currentTaskReference
+> > 1. Establecemos currentTaskStart = null
+> > 1. Establecemos currentTaskReference = null
+3. Para calcular el total de tiempos de un proyecto:
+> 1. Declaramos un acumulador = 0
+> 1. Recorremos proyecto.tasks
+> 1. Para cada objeto en tasks:
+> > 1. Calculamos subtotal = item.end - item.start
+> > 1. Añadimos al acumulador += subtotal
+> Terminado el proceso, acumulador presenta el total de tiempo para el proyecto.
+
 ## Store
 
 ### Available stores
@@ -11,7 +32,7 @@ $currentRate = <float>                      //Store for current price rate. Pers
 
 $currentTaskStart = <timestamp | null>      //Start time for running task if any. Not persistent.
 
-$currentTaskReference = <taskObject | null>        //Pointer to current task if any. Not persistent.
+$current currentTaskReference = <taskObject | null>        //Pointer to current project.tasks if any. Not persistent.
 
 $projects = [                               //Array store for projects objects. Persistent.
     {
