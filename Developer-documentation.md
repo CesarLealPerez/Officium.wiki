@@ -11,6 +11,7 @@
 2. Cuando se detienen todos los proyectos:
 > * Si los stores currentTaskReference y currentTaskStart son != de null
 > > 1. Creamos un objeto { start: currentTaskStart, end: Date.now() } y lo añadimos a currentTaskReference
+> * En cualquier caso:
 > > 1. Establecemos currentTaskStart = null
 > > 1. Establecemos currentTaskReference = null
 3. Para calcular el total de tiempos de un proyecto:
