@@ -9,7 +9,9 @@ $currentView = <string: Component name>     //Store for router. Not persistent.
 
 $currentRate = <float>                      //Store for current price rate. Persistent.
 
-$currentTaskStart = <timestamp | null>,     //Start time for running task.
+$currentTaskStart = <timestamp | null>,     //Start time for running task if any. Not persistent.
+
+$currentTaskReference = <taskObject | null>,       //Pointer to current task if any. Not persistent.
 
 $projects = [                               //Array store for projects objects. Persistent.
     {
