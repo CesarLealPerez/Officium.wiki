@@ -4,7 +4,7 @@
 
 ### Available stores
 
-```JavaScript
+```
 $currentView = <string>                     //Store for router. Component name. Not persistent.
 
 $currentRate = <float>                      //Store for current price rate. Persistent.
