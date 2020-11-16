@@ -2,4 +2,4 @@
 
 ## Table of Contents
 * [Developers documentation](https://github.com/CesarLealPerez/Officium/wiki/Developer-documentation)
-* [Mockup](https://github.com/CesarLealPerez/Officium/wiki/Mockup-and-wireframes)
+* [Mockup and wireframes](https://github.com/CesarLealPerez/Officium/wiki/Mockup-and-wireframes)
