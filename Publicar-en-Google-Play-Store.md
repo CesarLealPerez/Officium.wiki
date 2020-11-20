@@ -2,15 +2,15 @@
 
 Antes de comenzar con los pasos es necesario obtener un archivo APK de nuestra aplicación, dependiendo de las tecnologías que hayamos utilizado podemos realizarlo de varias formas: 
 
-- Obteniéndolo con la tecnología de [Apache Cordova](https://cordova.apache.org/) que podríamos usar más fácilmente si usamos previamente Framework7 con la opción de Cordova. => [Instrucciones para crear una apk en Cordova](https://medium.com/@emmanuel.haankwenda2018/how-to-create-an-android-or-ios-app-with-framework7-and-cordova-e1b8dbdfc396)
+- Obteniéndolo con la tecnología de [Apache Cordova](https://cordova.apache.org/) (que podríamos usar más fácilmente si usamos previamente Framework7 con la opción de Cordova.) => [Instrucciones para crear una apk en Cordova](https://medium.com/@emmanuel.haankwenda2018/how-to-create-an-android-or-ios-app-with-framework7-and-cordova-e1b8dbdfc396)
 
-- Obteniéndolo a través de [Android Studio](https://developer.android.com/studio) con el cual también conseguiremos fácilmente la firma (keystore) con lo que es bastante recomendable, sobre todo si solo hemos usado tecnologías web para realizarla (HTML, CSS y JS) o hemos usado Svelte y tenemos nuestros archivos subidos a un servidor con una URL protegida con SSL (https) (**Muy importante** tener una URL encriptada puesto que si no no funcionará).
+- Obteniéndolo a través de [Android Studio](https://developer.android.com/studio) con el cual también conseguiremos fácilmente la firma (keystore). Muy recomendable, sobre todo si solo hemos usado tecnologías web para realizarla (HTML, CSS y JS) o hemos usado Svelte. En este caso podemos subir nuestros archivos a un hosting con un dominio protegido con SSL (https) (**Muy importante** tener un dominio encriptado puesto que Google no tolera dominios sin está protección dentro de una APK).
 
 - También existen otros programas que te generan el APK con un enlace a una web o con una carpeta con los archivos web dentro. Estamos hablando de programas como [Website2APK](https://websitetoapk.com/), [Convertify](https://convertify.app/) o [WebViewGold](https://www.webviewgold.com/) que te ahorran muchísimo tiempo a cambio de un módico precio.
 
 - Por último, podemos también convertir nuestra web en una TWA que luego podremos publicar en la Google Play, esto viene a ser una PWA preparada para publicarse como una APK => [Instrucciones](https://victor-mochere.com/es/how-to-publish-a-pwa-on-google-play-store)
 
-De estas opciones yo **recomiendo la segunda**. De tal forma que podemos publicar desde una PWA a una app hecha con Svelte de la misma manera. => [Instrucciones](https://www.gestionatuweb.net/crear-webview-con-android-studio-para-cargar-una-web-en-una-app-android/) aunque también recomiendo ver los tutoriales de MoureDev sobre el tema => [Videotutorial](https://www.youtube.com/watch?v=qwb8qSw1d7s)
+De estas opciones yo **recomiendo la segunda**. De tal forma que podemos publicar desde una PWA a una app hecha con Svelte de la misma manera. => [Instrucciones](https://www.gestionatuweb.net/crear-webview-con-android-studio-para-cargar-una-web-en-una-app-android/) también recomiendo ver los tutoriales de MoureDev sobre el tema => [Videotutorial](https://www.youtube.com/watch?v=qwb8qSw1d7s)
 
 Al terminar es **MUY IMPORTANTE** **guardar el archivo keystore a buen recaudo** y tener claro cuáles son los credenciales que hemos puesto allí. Esto será necesario para futuras actualizaciones de la aplicación. Una vez firmada y publicada en la Google Play sólo servirá esa firma, si la pierdes no podrás volver a modificar la aplicación. 
 
