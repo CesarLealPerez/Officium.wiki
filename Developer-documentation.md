@@ -61,3 +61,25 @@ $currentRate = 43.51;
 </script>
 <p>{$currentRate}</p>
 ```
+
+## Name conventions
+
+Los Archivos de Svelte, comenzaran por mayúscula, si es nombre compuesto, Ambas con mayúscula ejemplos:
+(exceptuando main.js o archivos predeterminados de svelte)
+
+			Svelte.svelte------------ SvelteProject.svelte
+
+	main.js
+	NewProject.svelte
+	App.svelte
+	Chonometer.svelte
+	Principal.svelte
+	Project.svelte
+	ProjectList.svelte
+	SaveCloseTask.js
+	Store.js
+	TaskButtom.svelte
+	TaskTracker.svelte
+	Test.svelte
+	
+
